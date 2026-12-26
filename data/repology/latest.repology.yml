@@ -2,8 +2,8 @@
   srcname: zuse-bin
   binname: zuse-bin
   visiblename: zuse-bin
-  version: 0.28.5
-  origversion: 0.28.5-1
+  version: 0.29.4
+  origversion: 0.29.4-1
   status: outdated
   summary: Desktop and browser control plane for coding agents
   maintainers:
@@ -64,5 +64,29 @@
   summary: IRC client for the terminal made in Go with Bubbletea
   maintainers:
     - yiyu@yiyuzhou.io
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: zuse-bin
+  binname: zuse-bin
+  visiblename: zuse-bin
+  version: 0.29.4
+  origversion: 0.29.4-1
+  status: outdated
+  summary: Desktop and browser control plane for coding agents
+  maintainers:
+    - minpeter@aur
+  licenses:
+    - AGPL-3.0-only
+- repo: vaur
+  srcname: zuse-git
+  binname: zuse-git
+  visiblename: zuse-git
+  version: 0.0.0
+  origversion: 0.0.0-1
+  status: rolling
+  summary: A sleek, minimal IRC client for your terminal written in Go with Bubble Tea framework
+  maintainers:
+    - magrid0@aur
   licenses:
     - Apache-2.0
